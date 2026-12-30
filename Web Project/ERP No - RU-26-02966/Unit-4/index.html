@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Marks Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Marks Calculator</h1>
+
+        <p>Enter Student Details and Marks</p>
+
+        <form id="marksForm">
+
+            <label>Student Name:</label>
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter student name"
+                required
+            >
+
+            <h3>Enter Subject Marks (Out of 100)</h3>
+
+            <label>English:</label>
+            <input type="number" id="english" min="0" max="100" required>
+
+            <label>Mathematics:</label>
+            <input type="number" id="maths" min="0" max="100" required>
+
+            <label>Science:</label>
+            <input type="number" id="science" min="0" max="100" required>
+
+            <label>Computer:</label>
+            <input type="number" id="computer" min="0" max="100" required>
+
+            <label>Hindi:</label>
+            <input type="number" id="hindi" min="0" max="100" required>
+
+            <button type="submit">Calculate Result</button>
+
+            <button type="reset" class="reset-btn">
+                Reset
+            </button>
+
+        </form>
+
+        <!-- Result Section -->
+
+        <div id="result" class="result">
+
+            <h2>Student Result</h2>
+
+            <p id="resultName"></p>
+
+            <p id="total"></p>
+
+            <p id="percentage"></p>
+
+            <p id="grade"></p>
+
+            <p id="status"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
