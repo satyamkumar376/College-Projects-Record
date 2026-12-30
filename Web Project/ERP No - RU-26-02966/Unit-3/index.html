@@ -1,111 +1,124 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Registration Form</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 600px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-    input[type="text"], input[type="email"], input[type="tel"],
-    input[type="date"], select {
-      width: 100%;
-      padding: 8px;
-      margin: 5px 0 15px;
-      box-sizing: border-box;
-    }
-    fieldset {
-      margin-bottom: 15px;
-    }
-    button {
-      padding: 10px 20px;
-      cursor: pointer;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-    th, td {
-      border: 1px solid #555;
-      padding: 8px;
-      text-align: left;
-    }
-    th {
-      background-color: #eee;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Showcase</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <h1>Student Registration Form</h1>
+    <header>
+        <h1>SMART SHOP</h1>
+        <p>Discover Our Latest Products</p>
+    </header>
 
-  <form>
-    <label for="name">Name:</label>
-    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+    <main>
 
-    <label for="email">Email:</label>
-    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <h2 class="section-title">Our Products</h2>
 
-    <label for="phone">Phone Number:</label>
-    <input type="tel" id="phone" name="phone" placeholder="10-digit number"
-           pattern="[0-9]{10}" maxlength="10" title="Enter exactly 10 digits" required>
+        <div class="product-container">
 
-    <label for="dob">Date of Birth:</label>
-    <input type="date" id="dob" name="dob" required>
+            <!-- Product 1 -->
+            <div class="product-card">
 
-    <fieldset>
-      <legend>Gender</legend>
-      <input type="radio" id="male" name="gender" value="male" required>
-      <label for="male">Male</label>
-      <input type="radio" id="female" name="gender" value="female">
-      <label for="female">Female</label>
-      <input type="radio" id="other" name="gender" value="other">
-      <label for="other">Other</label>
-    </fieldset>
+                <span class="sale-badge">SALE</span>
 
-    <label for="course">Course:</label>
-    <select id="course" name="course" required>
-      <option value="">-- Select a course --</option>
-      <option value="bca">BCA</option>
-      <option value="btech">B.Tech</option>
-      <option value="bsc">B.Sc</option>
-      <option value="bba">BBA</option>
-    </select>
+                <img
+                    src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                    alt="Wireless headphones">
 
-    <button type="submit">Submit</button>
-  </form>
+                <h3>Wireless Headphones</h3>
 
-  <h2>Registered Students</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>Name</th>
-        <th>Roll Number</th>
-        <th>Course</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Abhishek Kumar</td>
-        <td>101</td>
-        <td>BCA</td>
-      </tr>
-      <tr>
-        <td>Priya Singh</td>
-        <td>102</td>
-        <td>B.Tech</td>
-      </tr>
-      <tr>
-        <td>Rahul Verma</td>
-        <td>103</td>
-        <td>B.Sc</td>
-      </tr>
-    </tbody>
-  </table>
+                <p>
+                    High-quality wireless headphones
+                    with excellent sound.
+                </p>
+
+                <h4>₹1,999</h4>
+
+                <button>Buy Now</button>
+
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <span class="sale-badge">NEW</span>
+
+                <img
+                    src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                    alt="Stylish wrist watch">
+
+                <h3>Smart Watch</h3>
+
+                <p>
+                    Stylish smartwatch with modern
+                    features and design.
+                </p>
+
+                <h4>₹2,499</h4>
+
+                <button>Buy Now</button>
+
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+                    alt="Red sports shoes">
+
+                <h3>Sports Shoes</h3>
+
+                <p>
+                    Comfortable sports shoes
+                    for everyday activities.
+                </p>
+
+                <h4>₹1,499</h4>
+
+                <button>Buy Now</button>
+
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <span class="sale-badge">HOT</span>
+
+                <img
+                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                    alt="Modern smartphone">
+
+                <h3>Smart Phone</h3>
+
+                <p>
+                    Powerful smartphone with
+                    advanced technology.
+                </p>
+
+                <h4>₹12,999</h4>
+
+                <button>Buy Now</button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Smart Shop. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
